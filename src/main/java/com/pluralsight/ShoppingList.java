@@ -11,6 +11,6 @@ public class ShoppingList {
         System.out.println("Bacon");
         System.out.println("Bananas");
         System.out.println("Apples");
-        System.out.println("Potatoes");
+        System.out.println("Potato");
     }
 }
